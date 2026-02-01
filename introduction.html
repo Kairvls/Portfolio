@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Introduction About Me</title>
+</head>
+<body onload="changeContent('home')">
+
+<nav class="container">
+    <h2>About<span>Me.</span></h2>
+    <ul>
+        <li onclick="changeContent('home')">HOME</li>
+        <li onclick="changeContent('about')">ABOUT</li>
+        <li onclick="changeContent('skills')">SKILLS</li>
+        <li onclick="changeContent('projects')">PROJECTS</li>
+        <!-- <li onclick="changeContent('goals')"></li> -->
+        <li onclick="changeContent('contact')">CONTACT</li>
+    </ul>
+</nav>
+
+<section class="hero container">
+    <div class="hero-text">
+        <small id="heroSmall">Hello, Welcome</small>
+        <h1 id="heroTitle">I'm Suan, Jhon Carlo</h1>
+        <p id="heroDesc">
+            I am a student developer who enjoys creating simple and useful systems.
+            I am currently learning web and software development.
+        </p>
+        <button id="heroBtn">Reach Me</button>
+    </div>
+
+    <div class="hero-img" id="heroImg">
+        <img src="image/myimage.jpg" alt="Profile Image">
+    </div>
+</section>
+
+<section id="aboutMore" class="about-more">
+    <h2>More About Me</h2>
+
+    <div class="about-grid">
+        <button class="about-card" onclick="showAbout(1)">
+            <span class="card-number">👨‍💻</span>
+            <p>My Developer Mindset</p>
+        </button>
+
+        <button class="about-card" onclick="showAbout(2)">
+            <span class="card-number">🛠</span>
+            <p>Technologies I Use</p>
+        </button>
+
+        <button class="about-card" onclick="showAbout(3)">
+            <span class="card-number">🎨</span>
+            <p>Design & Systems Focus</p>
+        </button>
+
+        <button class="about-card" onclick="showAbout(4)">
+            <span class="card-number">🚀</span>
+            <p>My Career Vision</p>
+        </button>
+
+        <button class="about-card" onclick="showAbout(5)">
+            <span class="card-number">📚</span>
+            <p>Continuous Learning</p>
+        </button>
+
+        <button class="about-card" onclick="showAbout(6)">
+            <span class="card-number">🤝</span>
+            <p>Collaboration & Teamwork</p>
+        </button>
+    </div>
+    
+</section>
+
+<section id="aboutSlider" class="about-slider">
+    <div class="slider-track">
+        <div class="slider-card">💡 Problem Solver</div>
+        <div class="slider-card">🎨 UI Focused</div>
+        <div class="slider-card">🧠 Logical Thinker</div>
+        <div class="slider-card">💻 System Builder</div>
+        <div class="slider-card">🚀 Fast Learner</div>
+        <div class="slider-card">📚 Always Improving</div>
+
+        <!-- duplicate for seamless loop -->
+        <div class="slider-card">💡 Problem Solver</div>
+        <div class="slider-card">🎨 UI Focused</div>
+        <div class="slider-card">🧠 Logical Thinker</div>
+        <div class="slider-card">💻 System Builder</div>
+        <div class="slider-card">🚀 Fast Learner</div>
+        <div class="slider-card">📚 Always Improving</div>
+    </div>
+</section>
+
+<section id="skillsMore" class="skills-more">
+    <div class="skills-grid">
+        <!-- JS will populate the 6 skill cards here -->
+    </div>
+</section>
+
+
+<section id="projectsMore" class="projects-more" style="display: none;">
+    <!-- <h2 style="text-align:center; color:#facc15; margin-bottom:20px;">Systems</h2> -->
+
+    <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/HardwareManagement.git" target="_blank">
+                <img src="image/project1.png" alt="Project 1">
+                <div class="project-info">
+                    <h3>Hardware Management System</h3>
+                    <p>Manage hardware inventory, and monitor usage efficiently.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/ArellanoUniversityComLab.git" target="_blank">
+                <img src="image/project2.png" alt="Project 2">
+                <div class="project-info">
+                    <h3>AU ComLab Management System</h3>
+                    <p>Organize computer lab schedules, monitor student activity.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/HotelReservation_System.git" target="_blank">
+                <img src="image/project3.png" alt="Project 3">
+                <div class="project-info">
+                    <h3>Hotel Management System</h3>
+                    <p>Handle hotel rooms, reservations, check-ins/outs, and guest management.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/Labamoto-Laundry-Shop.git" target="_blank">
+                <img src="image/project4.png" alt="Project 4">
+                <div class="project-info">
+                    <h3>Labamoto Laundry Shop Management System</h3>
+                    <p>Manage laundry orders, track customer requests, and streamline operations.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/RobinsonsSupermarket.git" target="_blank">
+                <img src="image/project5.png" alt="Project 5">
+                <div class="project-info">
+                    <h3>ShopMate Management System</h3>
+                    <p>Online ordering system for supermarkets with inventory and order tracking.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card">
+            <div class="project-img">
+                <a href="https://github.com/Kairvls/Calculator.git" target="_blank">
+                <img src="image/project6.png" alt="Project 6">
+                <div class="project-info">
+                    <h3>Simple Calculator</h3>
+                    <p>A simple calculator for basic arithmetic operations.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+</body>
+
+<script>
+const navItems = document.querySelectorAll("nav ul li");
+const hero = document.querySelector(".hero");
+const heroImg = document.getElementById("heroImg");
+
+const heroSmall = document.getElementById("heroSmall");
+const heroTitle = document.getElementById("heroTitle");
+const heroDesc = document.getElementById("heroDesc");
+const heroBtn = document.getElementById("heroBtn");
+const aboutMore = document.getElementById("aboutMore");
+const aboutSlider = document.getElementById("aboutSlider");
+const skillsSection = document.getElementById("skillsMore");
+const projectsSection = document.getElementById("projectsMore");
+
+navItems.forEach(item => {
+    item.addEventListener("click", () => {
+        navItems.forEach(i => i.classList.remove("active"));
+        item.classList.add("active");
+    });
+});
+
+function showAbout(id) {
+    const content = {
+        1: { title: "👨‍💻 My Developer Mindset", text: "I am a motivated student developer who enjoys learning by building real-world systems that solve practical problems." },
+        2: { title: "🛠 Technologies I Use", text: "I work with HTML, CSS, PHP, MySQL, JavaScript, and C# Windows Forms to create functional and user-friendly systems." },
+        3: { title: "🎨 Design & Systems Focus", text: "I focus on clean UI design, usability, and improving system workflows to deliver better user experiences." },
+        4: { title: "🚀 My Career Vision", text: "My goal is to become a professional software developer and build systems that help businesses and communities grow." },
+        5: { title: "📚 Continuous Learning", text: "I am always learning new frameworks, languages, and tools to improve my skills and keep up with industry trends." },
+        6: { title: "🤝 Collaboration & Teamwork", text: "I enjoy collaborating with others on projects, sharing ideas, and learning from feedback to deliver better results." }
+    };
+
+    Swal.fire({
+        title: content[id].title,
+        text: content[id].text,
+        icon: "info",
+        confirmButtonText: "Close",
+        background: "#f8fafc",
+        color: "#1f2937"
+    });
+}
+
+function animateText() {
+    const elements = [heroSmall, heroTitle, heroDesc, heroBtn];
+
+    elements.forEach((el, i) => {
+        el.classList.remove("slide-in");
+        el.style.opacity = 0;
+        el.style.transform = "translateX(-50px)";
+        void el.offsetWidth;
+        setTimeout(() => el.classList.add("slide-in"), i * 150);
+    });
+}
+
+function changeContent(section) {
+    animateText();
+
+    // Reset hero
+    hero.classList.remove("center");
+    heroImg.style.display = "block";
+    heroBtn.style.display = "inline-block";
+    heroBtn.onclick = null;
+
+    // Hide all sections by default
+    aboutSlider.style.display = "none";
+    aboutMore.style.display = "none";
+    skillsSection.style.display = "none";
+    projectsSection.style.display = "none";
+
+    // Pages with hero centered and image hidden
+    const centerHeroPages = ["about", "skills", "projects", "contact"];
+    if (centerHeroPages.includes(section)) {
+        hero.classList.add("center");
+        heroImg.style.display = "none";
+    }
+
+    switch(section) {
+        case "home":
+            heroSmall.innerText = "Hello, Welcome";
+            heroTitle.innerText = "I'm Suan, Jhon Carlo";
+            heroDesc.innerText = "I am a student developer who enjoys creating simple and useful systems.";
+            heroBtn.innerText = "Get in touch";
+            heroBtn.onclick = () => Swal.fire("📞 Contact me", "+63 912 801 3152", "info");
+            break;
+
+        case "about":
+            heroSmall.innerText = "About Me";
+            heroTitle.innerText = "Who Am I?";
+            heroDesc.innerText = "I am a student passionate about web and system development.";
+            heroBtn.innerText = "Read More";
+            aboutSlider.style.display = "block";
+            aboutMore.style.display = "none";
+
+            heroBtn.onclick = () => {
+                if (aboutMore.style.display === "block") {
+                    aboutMore.style.display = "none";
+                    aboutSlider.style.display = "block";
+                    heroBtn.innerText = "Read More";
+                } else {
+                    aboutMore.style.display = "block";
+                    aboutSlider.style.display = "none";
+                    heroBtn.innerText = "Show Less";
+                    aboutMore.scrollIntoView({ behavior: "smooth" });
+                }
+            };
+            break;
+
+        case "skills":
+            heroSmall.innerText = "My Skills";
+            heroTitle.innerText = "What I Can Do";
+            heroDesc.innerText = "Here are some of my main skills:";
+            heroBtn.style.display = "none";
+
+            // Populate Tech Stack dynamically
+            const skillsData = [
+                { skill: "HTML", desc: "I create semantic and responsive web pages using HTML5.", media: "image/html.jpg" },
+                { skill: "CSS", desc: "I style web pages with CSS3, including Flexbox and Grid layouts.", media: "image/css.jpg" },
+                { skill: "PHP", desc: "I build server-side logic using PHP for dynamic websites.", media: "image/php.jpg" },
+                { skill: "MySQL", desc: "I design and manage databases using MySQL for applications.", media: "image/mysql.jpg" },
+                { skill: "C#", desc: "I develop Windows Forms and backend logic using C#.", media: "image/csharp.jpg" },
+                { skill: "JavaScript", desc: "I enhance websites with interactive features using JS.", media: "image/javascript.jpg" },
+            ];
+
+            skillsSection.innerHTML = `<h2 style="text-align:center; color:#facc15; margin-bottom:20px;">Tech Stack</h2>`;
+            const skillsGrid = document.createElement("div");
+            skillsGrid.classList.add("skills-grid");
+            skillsSection.appendChild(skillsGrid);
+
+            skillsData.forEach(s => {
+                const card = document.createElement("div");
+                card.classList.add("skill-card");
+                card.innerHTML = `
+                    <h3>${s.skill}</h3>
+                    <p>${s.desc}</p>
+                    <div class="skill-media">
+                        <img src="${s.media}" alt="${s.skill}">
+                    </div>
+                `;
+                skillsGrid.appendChild(card);
+            });
+
+            skillsSection.style.display = "block";
+            break;
+
+        case "projects":
+            heroSmall.innerText = "My Projects";
+            heroTitle.innerText = "What I've Built";
+            heroDesc.innerText = "Here are some of my notable projects:";
+            heroBtn.style.display = "none";
+            projectsSection.style.display = "block";
+            break;
+
+        case "goals":
+            heroSmall.innerText = "My Goals";
+            heroTitle.innerText = "Future Plans";
+            heroDesc.innerText = "To become a professional software developer.";
+            heroBtn.innerText = "My Vision";
+            break;
+
+        case "contact":
+            heroSmall.innerText = "Get In Touch";
+            heroTitle.innerText = "Contact Me";
+
+            heroDesc.innerHTML = `
+            Email: jhoncarlosuan26@gmail.com
+                <div class="contact-panels">
+                    <div class="contact-panel" onclick="window.open('https://www.facebook.com/', '_blank')">
+                        <img src="image/fb.jpg" alt="Facebook" />
+                        <span>Facebook</span>
+                    </div>
+                    <div class="contact-panel" onclick="window.open('https://github.com/Kairvls', '_blank')">
+                        <img src="image/github.jpg" alt="GitHub" />
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            `;
+
+            heroBtn.innerText = "Send Message";
+            heroBtn.onclick = () => window.open("https://www.messenger.com", "_blank");
+            break;
+            }
+}
+</script>
+
+
+</html>

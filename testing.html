@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function changeContent(section) {
+    const small = document.getElementById("heroSmall");
+    const title = document.getElementById("heroTitle");
+    const desc = document.getElementById("heroDesc");
+    const btn = document.getElementById("heroBtn");
+
+    if (section === "home") {
+        small.innerText = "Hello, Welcome";
+        title.innerText = "I'm Jhon Carlo Suan";
+        desc.innerText = "I am a student developer who enjoys creating simple and useful systems. I am currently learning web and software development.";
+        btn.innerText = "Contact Me";
+
+        btn.onclick = () => {
+            Swal.fire({
+                title: '📞 Contact Me',
+                text: "You can reach me at: +63 912 345 6789", 
+                icon: 'info',
+                confirmButtonText: 'OK',
+                background: '#fefefe',
+                color: '#333'
+            });
+        };
+    }
+
+    if (section === "about") {
+        small.innerText = "About Me";
+        title.innerText = "Who Am I?";
+        desc.innerText = "I am a student passionate about web and system development, focusing on building practical and user-friendly applications.";
+        btn.innerText = "Read More";
+
+        btn.onclick = () => {
+            Swal.fire({
+                title: 'About Me',
+                text: "I am currently learning web development and system design. I enjoy creating projects that solve real-life problems and improve user experience. I am always excited to learn new technologies and challenge myself.",
+                icon: 'info',
+                showCancelButton: true,
+                confirmButtonText: 'Close',
+                cancelButtonText: 'Dismiss',
+                background: '#fefefe',
+                color: '#333'
+            });
+        };
+    }
+
+    if (section === "skills") {
+        small.innerText = "My Skills";
+        title.innerText = "What I Can Do";
+        desc.innerText = "HTML, CSS, PHP, MySQL, C# Windows Forms, and basic JavaScript for building functional systems.";
+        btn.innerText = "View Skills";
+
+        btn.onclick = () => {
+            window.open("https://github.com/Kairvls/HotelReservation_System", "_blank");
+        };
+    }
+
+    if (section === "projects") {
+        small.innerText = "My Projects";
+        title.innerText = "What I've Built";
+        desc.innerText = "Hotel Reservation System, Computer Lab Management System, and Online Market System.";
+        btn.innerText = "See Projects";
+
+        btn.onclick = () => {
+            window.open("https://github.com/Kairvls", "_blank");
+        };
+    }
+
+    
+    if (section === "goals") {
+        small.innerText = "My Goals";
+        title.innerText = "Future Plans";
+        desc.innerText =
+            "My goal is to become a professional software developer and create systems that help people and businesses work more efficiently.";
+        btn.innerText = "My Vision";
+
+        btn.onclick = () => {
+            Swal.fire({
+                title: '🌟 My Vision',
+                text: "My vision is to continuously improve my skills, work with real-world systems, and use technology to help people and businesses grow.",
+                icon: 'success',
+                showCancelButton: true,
+                confirmButtonText: 'Got it!',
+                cancelButtonText: 'Close',
+                background: '#f0f8ff',
+                color: '#333',
+                showClass: {
+                    popup: 'animate__animated animate__fadeInDown'
+                },
+                hideClass: {
+                    popup: 'animate__animated animate__fadeOutUp'
+                }
+            });
+        };
+    }
+
+
+    if (section === "contact") {
+        small.innerText = "Get In Touch";
+        title.innerText = "Contact Me";
+        desc.innerHTML = `
+        You can reach me through email or social media for collaborations, projects, or inquiries.<br><br>
+        Email: jhoncarlosuan26@gmail.com <br> <br>
+        <a href="https://www.facebook.com/" target="_blank" style="color:#facc15;">
+            My Facebook
+        </a>
+        `;
+        btn.innerText = "Send Message";
+
+        btn.onclick = () => {
+            window.open("https://www.messenger.com/t/4610108519050340", "_blank");
+            };
+        }
+    }
+
+    //if (aboutMore.style.display === "block") {
+                //aboutMore.style.display = "none";
+                //heroBtn.innerText = "Read More";
+            //} else {
+                //aboutMore.style.display = "block";
+                //heroBtn.innerText = "Show Less";
+                //aboutMore.scrollIntoView({ behavior: "smooth" });
+            //}
+    </script>
+</body>
+</html>
